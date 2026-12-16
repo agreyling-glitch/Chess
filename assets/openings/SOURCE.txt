@@ -1,4 +1,4 @@
 Lichess chess-openings (CC0-1.0)
 https://github.com/lichess-org/chess-openings
-Commit: 3ba6b20d31b2e6125cb0e6a2e792f400717d9d39
-Downloaded: 2026-11-06
+Commit: 48a8c0e733facfdc9a3723fe882e51ec28014074
+Downloaded: 2026-12-16
