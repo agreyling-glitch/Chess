@@ -8,7 +8,7 @@ license = "GPL-3.0-or-later"
 
 [workspace]
 members = ["crates/ironwood-protocol", "server"]
-exclude = ["vendor/chess-scid-rw", "vendor/sevenz-rust2"]
+exclude = ["vendor/chess", "vendor/chess-scid-rw", "vendor/sevenz-rust2"]
 default-members = ["."]
 resolver = "3"
 
@@ -18,7 +18,7 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 chess-scid-rw = { path = "vendor/chess-scid-rw", default-features = false }
 sevenz-rust2 = { path = "vendor/sevenz-rust2", default-features = false }
-chess = "3.2"
+chess = { path = "vendor/chess" }
 shakmaty = "0.30.1"
 eframe = { version = "=0.36.1", default-features = false, features = ["default_fonts", "wgpu", "links"] }
 egui = "=0.36.1"
