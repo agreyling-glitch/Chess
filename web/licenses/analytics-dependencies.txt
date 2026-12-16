@@ -1,4 +1,4 @@
-posthog-js 1.438.7 — LICENSE
+posthog-js 1.464.0 — LICENSE
 Copyright 2020 Posthog / Hiberly, Inc.
 
 Copyright 2015 Mixpanel, Inc.
