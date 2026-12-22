@@ -1,11 +1,22 @@
 ---
-lastmod: 2026-11-05T00:00:00-06:00
+lastmod: 2026-12-21T00:00:00-06:00
 title: "Play on Lichess"
 description: "Use the Lichess lobby, set up computer games, resume correspondence games, and chat during play."
 category: "using-ironwood"
 keywords: [lichess, online, rapid, classical, matchmaking, challenge, correspondence, sign-in, chat, Chess960, FEN, computer, unlimited]
 weight: 24
 ---
+
+## What is a lobby game?
+
+A **lobby game** is a game you arrange through Lichess's public matchmaking system. You choose how much time each player gets, and Lichess finds someone looking for a game with compatible settings. You don't need to know your opponent or arrange a game in advance.
+
+In Ironwood's Lichess lobby, choose how you'd like to play:
+
+- **Quick pairing** finds an opponent using a preset time control.
+- **Create a game** lets you set the clock, choose rated or casual play, and pick a preferred color.
+- **Challenge a friend** lets you skip public matchmaking and invite a specific player by username.
+- **Correspondence** gives each player one or more days to make each move.
 
 ## Connect and open the lobby
 
