@@ -1517,749 +1517,746 @@ function __wbg_get_imports() {
         __wbg_invalidateFramebuffer_4538559f02a556ae: function() { return handleError(function (arg0, arg1, arg2) {
             arg0.invalidateFramebuffer(arg1 >>> 0, arg2);
         }, arguments); },
-        __wbg_ironwood3dCompanionOpen_dacd9d34b98d2b12: function() {
+        __wbg_ironwood3dCompanionOpen_f3170ddcfebe8e78: function() {
             const ret = window.ironwood3dCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodAddCompanionEngine_70b6455b46269e8a: function() {
+        __wbg_ironwoodAddCompanionEngine_4ab147a0561f1ef4: function() {
             window.ironwoodAddCompanionEngine();
         },
-        __wbg_ironwoodArchiveAnalysisRuns_0bc045456e4d115f: function(arg0) {
+        __wbg_ironwoodArchiveAnalysisRuns_e669daeccf428cc2: function(arg0) {
             const ret = window.ironwoodArchiveAnalysisRuns();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodArchiveExplorerPage_0ca77b340d2fe24e: function(arg0) {
+        __wbg_ironwoodArchiveExplorerPage_2f3a29a51a3ed9f5: function(arg0) {
             window.ironwoodArchiveExplorerPage(arg0 !== 0);
         },
-        __wbg_ironwoodArchiveExplorerPreviewGame_6e6e751a4735db09: function(arg0, arg1) {
+        __wbg_ironwoodArchiveExplorerPreviewGame_1e8757066a303e8a: function(arg0, arg1) {
             window.ironwoodArchiveExplorerPreviewGame(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodArchiveExplorerRefresh_6a0ccab45c5cb54a: function() {
+        __wbg_ironwoodArchiveExplorerRefresh_1cffb51991ef9d68: function() {
             window.ironwoodArchiveExplorerRefresh();
         },
-        __wbg_ironwoodArchiveExplorer_8218c70e6e3357cb: function(arg0, arg1, arg2) {
+        __wbg_ironwoodArchiveExplorer_aa3e8caae8aed48c: function(arg0, arg1, arg2) {
             const ret = window.ironwoodArchiveExplorer(getStringFromWasm0(arg1, arg2));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodBackgroundCompanionMode_76d99e6b4a07354b: function() {
+        __wbg_ironwoodBackgroundCompanionMode_183df54c002675fc: function() {
             const ret = window.ironwoodBackgroundCompanionMode();
             return ret;
         },
-        __wbg_ironwoodBackgroundCompanionOpen_5a187daa310c7393: function() {
+        __wbg_ironwoodBackgroundCompanionOpen_b6bbeb7db164d3fd: function() {
             const ret = window.ironwoodBackgroundCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodBackgroundHeight_76ba53febdbaf615: function() {
+        __wbg_ironwoodBackgroundHeight_ee1a5442b09b7145: function() {
             const ret = window.ironwoodBackgroundHeight();
             return ret;
         },
-        __wbg_ironwoodBackgroundLibrary_7de0066953d1f9d2: function(arg0) {
+        __wbg_ironwoodBackgroundLibrary_1a50567f2d6093bf: function(arg0) {
             const ret = window.ironwoodBackgroundLibrary();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodBackgroundWidth_cc33c4142b764751: function() {
+        __wbg_ironwoodBackgroundWidth_3e138cb2f0506625: function() {
             const ret = window.ironwoodBackgroundWidth();
             return ret;
         },
-        __wbg_ironwoodBatchImportStatus_38b18b6a15f864e4: function(arg0) {
+        __wbg_ironwoodBatchImportStatus_5e522bbd8a38ac78: function(arg0) {
             const ret = window.ironwoodBatchImportStatus();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodBeginArchiveAnalysisRun_adef9dd8e769c241: function(arg0, arg1, arg2) {
+        __wbg_ironwoodBeginArchiveAnalysisRun_64d4ea59f8270c59: function(arg0, arg1, arg2) {
             const ret = window.ironwoodBeginArchiveAnalysisRun(getStringFromWasm0(arg1, arg2));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodBeginBatchImport_dfaf983fc7643b00: function(arg0) {
+        __wbg_ironwoodBeginBatchImport_52b73fc4556b2970: function(arg0) {
             window.ironwoodBeginBatchImport(arg0 !== 0);
         },
-        __wbg_ironwoodBeginBoardPngCopy_e01431ac43e849fa: function() {
+        __wbg_ironwoodBeginBoardPngCopy_0dc59a83e361ac2d: function() {
             const ret = window.ironwoodBeginBoardPngCopy();
             return ret;
         },
-        __wbg_ironwoodBeginSaveConfirmation_848948971887567f: function() {
+        __wbg_ironwoodBeginSaveConfirmation_99b2e92777094b81: function() {
             window.ironwoodBeginSaveConfirmation();
         },
-        __wbg_ironwoodBrowseImportFile_094a3ab6b30073f9: function() {
+        __wbg_ironwoodBrowseImportFile_8795c7f48e9a6042: function() {
             window.ironwoodBrowseImportFile();
         },
-        __wbg_ironwoodCancelImportFile_137635c76e50f7c9: function() {
+        __wbg_ironwoodCancelImportFile_1f9466edfdca14a5: function() {
             window.ironwoodCancelImportFile();
         },
-        __wbg_ironwoodChangeBackgroundInMain_7e722a81bf4ce900: function(arg0, arg1) {
+        __wbg_ironwoodChangeBackgroundInMain_0f07ae349bd4cd36: function(arg0, arg1) {
             const ret = window.ironwoodChangeBackgroundInMain(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodCheckCompanionUpdates_ffc336f33f0b30d3: function() {
+        __wbg_ironwoodCheckCompanionUpdates_a3baa8e0153bd23f: function() {
             window.ironwoodCheckCompanionUpdates();
         },
-        __wbg_ironwoodChessComStatus_8a833e7eafa0ee9c: function(arg0) {
+        __wbg_ironwoodChessComStatus_8ff86a87d797b8a6: function(arg0) {
             const ret = window.ironwoodChessComStatus();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodClearSavedGames_c27ecd1d14daaa20: function() {
+        __wbg_ironwoodClearSavedGames_891e0d69f235b056: function() {
             window.ironwoodClearSavedGames();
         },
-        __wbg_ironwoodCloseBackgroundCompanion_da2b3f406be8ed06: function() {
+        __wbg_ironwoodCloseBackgroundCompanion_b5005d01248cb734: function() {
             window.ironwoodCloseBackgroundCompanion();
         },
-        __wbg_ironwoodCloseLobbyCompanion_ef584304c15cbb3e: function() {
+        __wbg_ironwoodCloseLobbyCompanion_8bf026ed5c2f766c: function() {
             window.ironwoodCloseLobbyCompanion();
         },
-        __wbg_ironwoodCloseProfileCompanion_572bcc9ffdf29894: function() {
+        __wbg_ironwoodCloseProfileCompanion_9d5d82a20914e4c9: function() {
             window.ironwoodCloseProfileCompanion();
         },
-        __wbg_ironwoodCloseThemeCompanion_69242653ec91e33d: function() {
+        __wbg_ironwoodCloseThemeCompanion_6588bc98a76fbd6b: function() {
             window.ironwoodCloseThemeCompanion();
         },
-        __wbg_ironwoodCloseTrainingCompanion_24740e5ba3321bc4: function() {
+        __wbg_ironwoodCloseTrainingCompanion_918b042aab0e6171: function() {
             window.ironwoodCloseTrainingCompanion();
         },
-        __wbg_ironwoodCompanionDiagnostics_4af97e1869214420: function(arg0) {
+        __wbg_ironwoodCompanionDiagnostics_59589fc1360e0b43: function(arg0) {
             const ret = window.ironwoodCompanionDiagnostics();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodCompanionEngineCatalog_5c9d33ebcc3337c8: function(arg0, arg1) {
+        __wbg_ironwoodCompanionEngineCatalog_ec354c4694ffeed3: function(arg0, arg1) {
             const ret = window.ironwoodCompanionEngineCatalog(arg1 !== 0);
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodCompanionFeatureEnabled_e41d65952c014ea2: function() {
+        __wbg_ironwoodCompanionFeatureEnabled_ffb456c9ee01701e: function() {
             const ret = window.ironwoodCompanionFeatureEnabled();
             return ret;
         },
-        __wbg_ironwoodCompanionImportProgress_cde8989153e87b49: function(arg0) {
+        __wbg_ironwoodCompanionImportProgress_7c936db516d0a600: function(arg0) {
             const ret = window.ironwoodCompanionImportProgress();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodCompanionIndexProgress_48de2f353b728e52: function(arg0) {
+        __wbg_ironwoodCompanionIndexProgress_fd3c32dc110a257a: function(arg0) {
             const ret = window.ironwoodCompanionIndexProgress();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodCompanionMode_bd080dbe7941e3ef: function() {
+        __wbg_ironwoodCompanionMode_75e4967dab1a10a7: function() {
             const ret = window.ironwoodCompanionMode();
             return ret;
         },
-        __wbg_ironwoodCompanionPollChange_58dc104bdde42f7c: function(arg0) {
+        __wbg_ironwoodCompanionPollChange_44005d3ae9715b90: function(arg0) {
             const ret = window.ironwoodCompanionPollChange();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodCompanionSetAllowed_5d118b532b574ba2: function(arg0) {
+        __wbg_ironwoodCompanionSetAllowed_88aa4b18892b4f4c: function(arg0) {
             window.ironwoodCompanionSetAllowed(arg0 !== 0);
         },
-        __wbg_ironwoodCopyBoard_33474e51cb83c678: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodCopyBoard_d19d0f9460ba1431: function(arg0, arg1, arg2, arg3) {
             window.ironwoodCopyBoard(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodDockSidebarPopout_2023fd74676a62d0: function() {
+        __wbg_ironwoodDockSidebarPopout_551eff69ed3134f4: function() {
             window.ironwoodDockSidebarPopout();
         },
-        __wbg_ironwoodDownloadCompanion_2bf56035fa38ff90: function() {
+        __wbg_ironwoodDownloadCompanion_f86dbe5512b19888: function() {
             window.ironwoodDownloadCompanion();
         },
-        __wbg_ironwoodEndBatchImport_41b03393ab3c9590: function() {
+        __wbg_ironwoodEndBatchImport_23065c22e19453bd: function() {
             window.ironwoodEndBatchImport();
         },
-        __wbg_ironwoodEnsureImportedIndex_808330d62afc9b01: function() {
+        __wbg_ironwoodEnsureImportedIndex_823a45139c8beb2d: function() {
             window.ironwoodEnsureImportedIndex();
         },
-        __wbg_ironwoodExplorerRefresh_80b170a7e3f57adf: function() {
+        __wbg_ironwoodExplorerRefresh_ef0761ca7d5b3899: function() {
             window.ironwoodExplorerRefresh();
         },
-        __wbg_ironwoodExplorerRetry_885f609bd5f58b2b: function() {
+        __wbg_ironwoodExplorerRetry_184f429fddfe176b: function() {
             window.ironwoodExplorerRetry();
         },
-        __wbg_ironwoodExplorerSignedIn_8702d25f74cd087d: function() {
+        __wbg_ironwoodExplorerSignedIn_aac48be14615b784: function() {
             const ret = window.ironwoodExplorerSignedIn();
             return ret;
         },
-        __wbg_ironwoodExplorer_c943d51b4979519d: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16) {
+        __wbg_ironwoodExplorer_5068238bb351d890: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16) {
             const ret = window.ironwoodExplorer(getStringFromWasm0(arg1, arg2), getStringFromWasm0(arg3, arg4), getStringFromWasm0(arg5, arg6), getStringFromWasm0(arg7, arg8), getStringFromWasm0(arg9, arg10), getStringFromWasm0(arg11, arg12), getStringFromWasm0(arg13, arg14), getStringFromWasm0(arg15, arg16));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodFailBoardPngCopy_12c8229111eb97ac: function(arg0, arg1) {
+        __wbg_ironwoodFailBoardPngCopy_05ec70414ac83b37: function(arg0, arg1) {
             window.ironwoodFailBoardPngCopy(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodFetchChessCom_1dcd6e9f1ee7b8b9: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodFetchChessCom_9ed14fa3ff25493d: function(arg0, arg1, arg2, arg3) {
             window.ironwoodFetchChessCom(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodFetchLichess_32d6fdc1deed7bb2: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodFetchLichess_4a72b8b022fc9f16: function(arg0, arg1, arg2, arg3) {
             window.ironwoodFetchLichess(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodFicsCompanionMode_9b7f0ea3ed875f0c: function() {
+        __wbg_ironwoodFicsCompanionMode_b7ccfe07f0d3ee66: function() {
             const ret = window.ironwoodFicsCompanionMode();
             return ret;
         },
-        __wbg_ironwoodFicsCompanionOpen_7137771e72c8972b: function() {
+        __wbg_ironwoodFicsCompanionOpen_ab783d990f5d2c4c: function() {
             const ret = window.ironwoodFicsCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodFicsConnectRegistered_cda8823da5438932: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodFicsConnectRegistered_736174e16872c620: function(arg0, arg1, arg2, arg3) {
             window.ironwoodFicsConnectRegistered(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodFicsConnect_ac06e142a38be229: function() {
+        __wbg_ironwoodFicsConnect_ddc356a286f3374a: function() {
             window.ironwoodFicsConnect();
         },
-        __wbg_ironwoodFicsDisconnect_1d983dfa4c775f77: function() {
+        __wbg_ironwoodFicsDisconnect_7fa3e9b6c8074a46: function() {
             window.ironwoodFicsDisconnect();
         },
-        __wbg_ironwoodFicsPoll_7e3bc33ec588f8db: function(arg0) {
+        __wbg_ironwoodFicsPoll_283d3e04c97103f0: function(arg0) {
             const ret = window.ironwoodFicsPoll();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodFicsSendCommand_d0df0751a227407f: function(arg0, arg1) {
+        __wbg_ironwoodFicsSendCommand_a6f52a545cb236d8: function(arg0, arg1) {
             window.ironwoodFicsSendCommand(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodFicsSend_4814a32a2062ceab: function(arg0, arg1) {
+        __wbg_ironwoodFicsSend_e342791d44e85879: function(arg0, arg1) {
             window.ironwoodFicsSend(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodFinishBoardPngCopy_b5ba67ccff93cc43: function(arg0, arg1, arg2) {
+        __wbg_ironwoodFinishBoardPngCopy_2249d6ea9350403b: function(arg0, arg1, arg2) {
             window.ironwoodFinishBoardPngCopy(arg0, getStringFromWasm0(arg1, arg2));
         },
-        __wbg_ironwoodFinishSaveConfirmation_1893024ee79e436f: function() {
+        __wbg_ironwoodFinishSaveConfirmation_f1826fb353dc3886: function() {
             window.ironwoodFinishSaveConfirmation();
         },
-        __wbg_ironwoodFirstFrame_5b1dbb510a926ad7: function() {
+        __wbg_ironwoodFirstFrame_9d06a49fdd2557e9: function() {
             window.ironwoodFirstFrame();
         },
-        __wbg_ironwoodHasDeferredUpdate_98ef837a8f23e2ea: function() {
+        __wbg_ironwoodHasDeferredUpdate_22823a4cb7e221dc: function() {
             const ret = window.ironwoodHasDeferredUpdate();
             return ret;
         },
-        __wbg_ironwoodImportFileStatus_f2444cda070db71a: function(arg0) {
+        __wbg_ironwoodImportFileStatus_5edb4768e7113339: function(arg0) {
             const ret = window.ironwoodImportFileStatus();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodImportLocationCatalog_018c931d749aff0d: function(arg0) {
+        __wbg_ironwoodImportLocationCatalog_6dbd98bc072d9ee8: function(arg0) {
             const ret = window.ironwoodImportLocationCatalog();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodImportedIndexReady_62060c8be2e63caf: function() {
+        __wbg_ironwoodImportedIndexReady_e44c6225f4294da0: function() {
             const ret = window.ironwoodImportedIndexReady();
             return ret;
         },
-        __wbg_ironwoodInitializeCompanionEngine_e4c9c98d105fa515: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodInitializeCompanionEngine_b64ce8fa66ec8b9f: function(arg0, arg1, arg2, arg3) {
             window.ironwoodInitializeCompanionEngine(arg0, arg1, getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodInstall3dRepaint_955ac0ee00dede91: function(arg0) {
+        __wbg_ironwoodInstall3dRepaint_d73f6148bc39c155: function(arg0) {
             window.ironwoodInstall3dRepaint(arg0);
         },
-        __wbg_ironwoodInstallCompanionUpdate_8bc63864db693706: function() {
+        __wbg_ironwoodInstallCompanionUpdate_176508dfaf09ea1a: function() {
             window.ironwoodInstallCompanionUpdate();
         },
-        __wbg_ironwoodIsImportedDuplicate_90afa988e68f7b36: function(arg0, arg1) {
+        __wbg_ironwoodIsImportedDuplicate_6d9e6cca33a16f20: function(arg0, arg1) {
             const ret = window.ironwoodIsImportedDuplicate(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodLayoutCompanionSettings_c7d8014cd0bce8a7: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_ironwoodLayoutCompanionSettings_2597ab091b378ba8: function(arg0, arg1, arg2, arg3, arg4) {
             window.ironwoodLayoutCompanionSettings(arg0 !== 0, arg1, arg2, arg3, arg4);
         },
-        __wbg_ironwoodLayoutHistoryBackup_705edbf0d1283970: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_ironwoodLayoutHistoryBackup_1b73e67634551682: function(arg0, arg1, arg2, arg3, arg4) {
             window.ironwoodLayoutHistoryBackup(arg0 !== 0, arg1, arg2, arg3, arg4);
         },
-        __wbg_ironwoodLayoutStorageInfo_9dd81897a37442ae: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_ironwoodLayoutStorageInfo_3c7947c576828943: function(arg0, arg1, arg2, arg3, arg4) {
             window.ironwoodLayoutStorageInfo(arg0 !== 0, arg1, arg2, arg3, arg4);
         },
-        __wbg_ironwoodLichessCommand_071045522598a320: function(arg0, arg1) {
+        __wbg_ironwoodLichessCommand_bba8c2ee3f9d4797: function(arg0, arg1) {
             window.ironwoodLichessCommand(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodLichessConnect_4b85fc7300922542: function() {
+        __wbg_ironwoodLichessConnect_2902bc790e54b92c: function() {
             window.ironwoodLichessConnect();
         },
-        __wbg_ironwoodLichessDisconnect_36d3fb50dc617d9a: function() {
+        __wbg_ironwoodLichessDisconnect_6b647937b30ee3ed: function() {
             window.ironwoodLichessDisconnect();
         },
-        __wbg_ironwoodLichessMove_71f821f4da63ddb5: function(arg0, arg1) {
+        __wbg_ironwoodLichessMove_0d5a5d5914b2c839: function(arg0, arg1) {
             window.ironwoodLichessMove(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodLichessPoll_a337ee5e398dea39: function(arg0) {
+        __wbg_ironwoodLichessPoll_86f2f8361bb3e45a: function(arg0) {
             const ret = window.ironwoodLichessPoll();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodLichessSignIn_afa15db4411b1a95: function() {
+        __wbg_ironwoodLichessSignIn_ba35a2ebb941c2fb: function() {
             window.ironwoodLichessSignIn();
         },
-        __wbg_ironwoodLichessSignOut_4b1eb64bb91fac2e: function() {
+        __wbg_ironwoodLichessSignOut_b5d303874213a563: function() {
             window.ironwoodLichessSignOut();
         },
-        __wbg_ironwoodLichessStatus_8bd36004a8691ec1: function(arg0) {
+        __wbg_ironwoodLichessStatus_19eea208171ac889: function(arg0) {
             const ret = window.ironwoodLichessStatus();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodLoadBoardTheme_4533ecd6e568e7af: function() { return handleError(function (arg0, arg1) {
+        __wbg_ironwoodLoadBoardTheme_bca6f5ce225cb1c1: function() { return handleError(function (arg0, arg1) {
             const ret = window.ironwoodLoadBoardTheme(getStringFromWasm0(arg0, arg1));
             return ret;
         }, arguments); },
-        __wbg_ironwoodLoadPieceTheme_d15e3f6e5265ea7e: function() { return handleError(function (arg0, arg1) {
+        __wbg_ironwoodLoadPieceTheme_ada33992a5667561: function() { return handleError(function (arg0, arg1) {
             const ret = window.ironwoodLoadPieceTheme(getStringFromWasm0(arg0, arg1));
             return ret;
         }, arguments); },
-        __wbg_ironwoodLobbyActionInMain_722a85d22a0a02cc: function(arg0, arg1) {
+        __wbg_ironwoodLobbyActionInMain_dc622996195497d8: function(arg0, arg1) {
             const ret = window.ironwoodLobbyActionInMain(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodLobbyCompanionMode_3dc01edeea10d133: function() {
+        __wbg_ironwoodLobbyCompanionMode_0ca32bd17a0f0fd1: function() {
             const ret = window.ironwoodLobbyCompanionMode();
             return ret;
         },
-        __wbg_ironwoodLobbyCompanionOpen_33db3ed3c68d2591: function() {
+        __wbg_ironwoodLobbyCompanionOpen_6452097b3404ad63: function() {
             const ret = window.ironwoodLobbyCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodManageArchiveAnalyses_1d5afa4683eedfee: function() {
+        __wbg_ironwoodManageArchiveAnalyses_d302af3cdfb52c64: function() {
             window.ironwoodManageArchiveAnalyses();
         },
-        __wbg_ironwoodManageCompanionConnection_961e809ee99cbb17: function() {
+        __wbg_ironwoodManageCompanionConnection_35f05dc21511c8c4: function() {
             window.ironwoodManageCompanionConnection();
         },
-        __wbg_ironwoodManageCompanionConnection_d571313484ef98de: function() {
+        __wbg_ironwoodManageCompanionConnection_4d4a01717c480817: function() {
             window.ironwoodManageCompanionConnection();
         },
-        __wbg_ironwoodManageCompanionEngines_e27f88925903bddf: function(arg0, arg1) {
+        __wbg_ironwoodManageCompanionEngines_516adb31cef70aa6: function(arg0, arg1) {
             window.ironwoodManageCompanionEngines(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodOpen3dCompanion_b7d3cba60a5f8e24: function() {
+        __wbg_ironwoodOpen3dCompanion_ecdcab436c643f42: function() {
             const ret = window.ironwoodOpen3dCompanion();
             return ret;
         },
-        __wbg_ironwoodOpenArchiveExplorerFilters_c13acbba59e2c400: function() {
+        __wbg_ironwoodOpenArchiveExplorerFilters_5fd3da18dd0b27ed: function() {
             window.ironwoodOpenArchiveExplorerFilters();
         },
-        __wbg_ironwoodOpenBackgroundCompanion_19e4e889fc1c1862: function() {
+        __wbg_ironwoodOpenBackgroundCompanion_30d2ea28f6208457: function() {
             const ret = window.ironwoodOpenBackgroundCompanion();
             return ret;
         },
-        __wbg_ironwoodOpenBugReport_97423b01fe5144e4: function(arg0, arg1, arg2) {
+        __wbg_ironwoodOpenBugReport_ca93ae531eb016f4: function(arg0, arg1, arg2) {
             window.ironwoodOpenBugReport(arg0, getStringFromWasm0(arg1, arg2));
         },
-        __wbg_ironwoodOpenFicsCompanion_1fc6585773472628: function() {
+        __wbg_ironwoodOpenFicsCompanion_d94e28703d3c5373: function() {
             const ret = window.ironwoodOpenFicsCompanion();
             return ret;
         },
-        __wbg_ironwoodOpenGameLibrary_f726d5f7cad4bb42: function() {
+        __wbg_ironwoodOpenGameLibrary_d87d4ad425eec95d: function() {
             window.ironwoodOpenGameLibrary();
         },
-        __wbg_ironwoodOpenLobbyCompanion_0f5ba81e0c53d77d: function() {
+        __wbg_ironwoodOpenLobbyCompanion_8877620b6960da97: function() {
             const ret = window.ironwoodOpenLobbyCompanion();
             return ret;
         },
-        __wbg_ironwoodOpenPickedStudy_b00eec8caf2ecf12: function(arg0, arg1) {
+        __wbg_ironwoodOpenPickedStudy_e3dfcdea4df2020f: function(arg0, arg1) {
             window.ironwoodOpenPickedStudy(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodOpenPositionEditor_5a4e75e53ab92732: function() { return handleError(function (arg0, arg1) {
+        __wbg_ironwoodOpenPositionEditor_8d024eccddf90f60: function() { return handleError(function (arg0, arg1) {
             window.ironwoodOpenPositionEditor(getStringFromWasm0(arg0, arg1));
         }, arguments); },
-        __wbg_ironwoodOpenProfileCompanion_00723f4feec06558: function(arg0, arg1) {
+        __wbg_ironwoodOpenProfileCompanion_1b9c07750ae0477d: function(arg0, arg1) {
             const ret = window.ironwoodOpenProfileCompanion(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodOpenScid5Files_2c087444dac66ef1: function() { return handleError(function (arg0) {
+        __wbg_ironwoodOpenScid5Files_cabc5119d0fa9ad3: function() { return handleError(function (arg0) {
             const ret = window.ironwoodOpenScid5Files(arg0);
             return ret;
         }, arguments); },
-        __wbg_ironwoodOpenScoresheet_2adb0aa267741a3c: function() {
+        __wbg_ironwoodOpenScoresheet_4361e546a4cca071: function() {
             window.ironwoodOpenScoresheet();
         },
-        __wbg_ironwoodOpenSevenZipFile_bd690df7e6678975: function() { return handleError(function (arg0) {
+        __wbg_ironwoodOpenSevenZipFile_c4c041b2baca14a1: function() { return handleError(function (arg0) {
             const ret = window.ironwoodOpenSevenZipFile(arg0);
             return ret;
         }, arguments); },
-        __wbg_ironwoodOpenSidebarPopout_4f19aa3239262698: function() {
+        __wbg_ironwoodOpenSidebarPopout_576049d982fc2094: function() {
             const ret = window.ironwoodOpenSidebarPopout();
             return ret;
         },
-        __wbg_ironwoodOpenThemeCompanion_d5c439061c4e0089: function() {
+        __wbg_ironwoodOpenThemeCompanion_81f38a26cee9e35a: function() {
             const ret = window.ironwoodOpenThemeCompanion();
             return ret;
         },
-        __wbg_ironwoodOpenTrainingCompanion_389fe449657a8c43: function() {
+        __wbg_ironwoodOpenTrainingCompanion_5aa38bc9f3664a69: function() {
             const ret = window.ironwoodOpenTrainingCompanion();
             return ret;
         },
-        __wbg_ironwoodPlayChessSound_15c271298d3ae9ee: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6) {
+        __wbg_ironwoodPlayChessSound_4ceb584fc9f9a1e0: function(arg0, arg1, arg2, arg3, arg4, arg5, arg6) {
             window.ironwoodPlayChessSound(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3), arg4, arg5, arg6);
         },
-        __wbg_ironwoodPollChessCom_8e0e62de1ca322f9: function(arg0) {
+        __wbg_ironwoodPollChessCom_4ae21f8e06bce003: function(arg0) {
             const ret = window.ironwoodPollChessCom();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodPollImportFile_58ed3abdbe38e77d: function(arg0) {
+        __wbg_ironwoodPollImportFile_fd11b15f15ad5993: function(arg0) {
             const ret = window.ironwoodPollImportFile();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodPollLichess_3b25b532384a5c8e: function(arg0) {
+        __wbg_ironwoodPollLichess_4dddaffe4be06630: function(arg0) {
             const ret = window.ironwoodPollLichess();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodPollPositionEditor_0c4181939ee06c90: function(arg0) {
+        __wbg_ironwoodPollPositionEditor_8f8cd45a29b763e5: function(arg0) {
             const ret = window.ironwoodPollPositionEditor();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodPollScoresheet_c46bedb2ac9c03b0: function(arg0) {
+        __wbg_ironwoodPollScoresheet_f9f462779426e2a9: function(arg0) {
             const ret = window.ironwoodPollScoresheet();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodPollStudyRefresh_293ac9279e3dab47: function(arg0) {
+        __wbg_ironwoodPollStudyRefresh_5c4f146c27955215: function(arg0) {
             const ret = window.ironwoodPollStudyRefresh();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodProfileCompanionInitial_ca9955e12b85b4d1: function(arg0) {
+        __wbg_ironwoodProfileCompanionInitial_8c1a23a4166e6d2e: function(arg0) {
             const ret = window.ironwoodProfileCompanionInitial();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodProfileCompanionMode_d22f7bd38a710983: function() {
+        __wbg_ironwoodProfileCompanionMode_ed3fb6c707afa397: function() {
             const ret = window.ironwoodProfileCompanionMode();
             return ret;
         },
-        __wbg_ironwoodProfileCompanionOpen_6c9c8e4499544a4b: function() {
+        __wbg_ironwoodProfileCompanionOpen_d69f8623c6e9eae5: function() {
             const ret = window.ironwoodProfileCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodPublish3dPosition_cd56ffdbb00c8c3b: function(arg0, arg1) {
+        __wbg_ironwoodPublish3dPosition_c99310209c13f471: function(arg0, arg1) {
             window.ironwoodPublish3dPosition(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodPublishFicsCompanion_f278f955853d8759: function(arg0, arg1) {
+        __wbg_ironwoodPublishFicsCompanion_e85a4f5d69b0d24b: function(arg0, arg1) {
             window.ironwoodPublishFicsCompanion(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodPublishLobby_b9f6d95dd6d7dd61: function(arg0, arg1) {
+        __wbg_ironwoodPublishLobby_31800112cf897516: function(arg0, arg1) {
             window.ironwoodPublishLobby(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodPublishProfileState_882ba8449ea3a94e: function(arg0, arg1) {
+        __wbg_ironwoodPublishProfileState_ecd78d66834cbd66: function(arg0, arg1) {
             window.ironwoodPublishProfileState(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodPublishTrainingLive_61c896a9afb92d8a: function(arg0) {
+        __wbg_ironwoodPublishTrainingLive_2cff0da6d56566c5: function(arg0) {
             window.ironwoodPublishTrainingLive(arg0 !== 0);
         },
-        __wbg_ironwoodPuzzles_3b4906b5b9cf76d5: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_ironwoodPuzzles_7a0ec5a81b9483be: function(arg0, arg1, arg2, arg3, arg4) {
             const ret = window.ironwoodPuzzles(getStringFromWasm0(arg1, arg2), getStringFromWasm0(arg3, arg4));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodRead3dPosition_77b16c762f5dd0ef: function(arg0) {
+        __wbg_ironwoodRead3dPosition_d5b60587cc730154: function(arg0) {
             const ret = window.ironwoodRead3dPosition();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodReadFicsCompanion_8b7a91a1977c60f1: function(arg0) {
+        __wbg_ironwoodReadFicsCompanion_a8bbb1df9ea7137c: function(arg0) {
             const ret = window.ironwoodReadFicsCompanion();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodReadLobby_196a2624b2174118: function(arg0) {
+        __wbg_ironwoodReadLobby_618133f445a3b0b8: function(arg0) {
             const ret = window.ironwoodReadLobby();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodReadPgnZip_b6cf6f64341c1427: function() { return handleError(function (arg0) {
+        __wbg_ironwoodReadPgnZip_9658f910d1f09e6c: function() { return handleError(function (arg0) {
             const ret = window.ironwoodReadPgnZip(arg0);
             return ret;
         }, arguments); },
-        __wbg_ironwoodReadProfileState_3da53624bdc657b5: function(arg0) {
+        __wbg_ironwoodReadProfileState_ed64abe4ee175527: function(arg0) {
             const ret = window.ironwoodReadProfileState();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodReadScidFiles_0f0305d8f0943a57: function() { return handleError(function (arg0) {
+        __wbg_ironwoodReadScidFiles_72d12eae9366b64d: function() { return handleError(function (arg0) {
             const ret = window.ironwoodReadScidFiles(arg0);
             return ret;
         }, arguments); },
-        __wbg_ironwoodReadTrainingLive_c19fbb447296c53b: function() {
+        __wbg_ironwoodReadTrainingLive_81409936c7ce5f1f: function() {
             const ret = window.ironwoodReadTrainingLive();
             return ret;
         },
-        __wbg_ironwoodRecentImportUsernames_047d159cc9469dce: function(arg0, arg1, arg2) {
+        __wbg_ironwoodRecentImportUsernames_afcf71c206990cf4: function(arg0, arg1, arg2) {
             const ret = window.ironwoodRecentImportUsernames(getStringFromWasm0(arg1, arg2));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodRefreshArchiveAnalysisRuns_e2ad1dfbd930f345: function() {
+        __wbg_ironwoodRefreshArchiveAnalysisRuns_b890007828572c20: function() {
             window.ironwoodRefreshArchiveAnalysisRuns();
         },
-        __wbg_ironwoodRefreshCompanionDiagnostics_9dd32f63835765b3: function() {
+        __wbg_ironwoodRefreshCompanionDiagnostics_4cc8882c9615f30c: function() {
             window.ironwoodRefreshCompanionDiagnostics();
         },
-        __wbg_ironwoodRefreshCompanionEngines_e019e1ee32f5bf15: function() {
+        __wbg_ironwoodRefreshCompanionEngines_aeaebb8fbb42ced6: function() {
             window.ironwoodRefreshCompanionEngines();
         },
-        __wbg_ironwoodRefreshStorageStatus_2ddeec154891768f: function() {
+        __wbg_ironwoodRefreshStorageStatus_fa97c5abfd8d67e0: function() {
             window.ironwoodRefreshStorageStatus();
         },
-        __wbg_ironwoodRefreshStudyPicker_7066a7e96a9d6398: function() {
+        __wbg_ironwoodRefreshStudyPicker_5cf429a58028a834: function() {
             window.ironwoodRefreshStudyPicker();
         },
-        __wbg_ironwoodRefreshStudy_f0d3b098bf953fd9: function(arg0, arg1) {
+        __wbg_ironwoodRefreshStudy_9e266ad35a64a81b: function(arg0, arg1) {
             window.ironwoodRefreshStudy(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodRefreshVersionDiagnostics_d7c7a772b4ab44a5: function() {
+        __wbg_ironwoodRefreshVersionDiagnostics_da957962a26ee977: function() {
             window.ironwoodRefreshVersionDiagnostics();
         },
-        __wbg_ironwoodRegisterCompanionSettings_a1a8a6185d3465b6: function(arg0) {
+        __wbg_ironwoodRegisterCompanionSettings_78f6d777490c506b: function(arg0) {
             window.ironwoodRegisterCompanionSettings(arg0);
         },
-        __wbg_ironwoodRemoveBackground_ff127dc21bd92a2f: function() {
+        __wbg_ironwoodRemoveBackground_2c0680a04b7677ff: function() {
             window.ironwoodRemoveBackground();
         },
-        __wbg_ironwoodResetLocalData_b8c2b7ae76dd0d12: function() {
+        __wbg_ironwoodResetLocalData_aad75be781fb6c54: function() {
             window.ironwoodResetLocalData();
         },
-        __wbg_ironwoodReviewProfileInMain_68aadf57a1425236: function(arg0, arg1) {
+        __wbg_ironwoodReviewProfileInMain_aae16556201d4e9c: function(arg0, arg1) {
             const ret = window.ironwoodReviewProfileInMain(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodSelectArchiveAnalysisRun_5d9a070e84e4320e: function(arg0, arg1) {
+        __wbg_ironwoodSelectArchiveAnalysisRun_f856ebd179e585fb: function(arg0, arg1) {
             window.ironwoodSelectArchiveAnalysisRun(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodSelectBackground_9410d7ad3894e9c9: function(arg0, arg1) {
+        __wbg_ironwoodSelectBackground_1e1553f1d5ef5ea8: function(arg0, arg1) {
             window.ironwoodSelectBackground(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodSelectCompanionEngine_0702840b8baa2464: function(arg0, arg1) {
+        __wbg_ironwoodSelectCompanionEngine_d680634a21a8f26a: function(arg0, arg1) {
             window.ironwoodSelectCompanionEngine(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodSelectThemeInMain_bcf419a3ac6c78dc: function(arg0, arg1) {
+        __wbg_ironwoodSelectThemeInMain_feeb0d375f114a78: function(arg0, arg1) {
             const ret = window.ironwoodSelectThemeInMain(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodSetImportLocation_7db1dc0a4173d7dc: function(arg0, arg1) {
+        __wbg_ironwoodSetImportLocation_a80864cd5747f8d4: function(arg0, arg1) {
             const ret = window.ironwoodSetImportLocation(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodSetStudyPickerLocation_09fccc54697c370b: function(arg0, arg1) {
+        __wbg_ironwoodSetStudyPickerLocation_1348257dd4ff53b5: function(arg0, arg1) {
             window.ironwoodSetStudyPickerLocation(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodShowProfileGamePreview_4d69e8381cdd1a2a: function() { return handleError(function (arg0, arg1) {
+        __wbg_ironwoodShowProfileGamePreview_f3d2f9947d60242b: function() { return handleError(function (arg0, arg1) {
             window.ironwoodShowProfileGamePreview(getStringFromWasm0(arg0, arg1));
         }, arguments); },
-        __wbg_ironwoodSidebarPopoutOpen_e8facd30ba6648d4: function() {
+        __wbg_ironwoodSidebarPopoutOpen_8cf0fd1519e85b05: function() {
             const ret = window.ironwoodSidebarPopoutOpen();
             return ret;
         },
-        __wbg_ironwoodStartNewStoredGame_22738d8fd651e48b: function(arg0, arg1) {
+        __wbg_ironwoodStartNewStoredGame_0c540e1bac6b8ec8: function(arg0, arg1) {
             window.ironwoodStartNewStoredGame(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodStartTrainingInMain_389314dbf8299f9d: function(arg0, arg1) {
+        __wbg_ironwoodStartTrainingInMain_3a4a9f162a32e850: function(arg0, arg1) {
             const ret = window.ironwoodStartTrainingInMain(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodStorageStatus_b892594c4202fd40: function(arg0) {
+        __wbg_ironwoodStorageStatus_730defe5277655f6: function(arg0) {
             const ret = window.ironwoodStorageStatus();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodStoreCurrentGame_fa66691e2cdfc3d0: function(arg0, arg1) {
+        __wbg_ironwoodStoreCurrentGame_39b96de5cdb02093: function(arg0, arg1) {
             window.ironwoodStoreCurrentGame(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodStoreImportedGame_050decb6aac46a16: function(arg0, arg1) {
+        __wbg_ironwoodStoreImportedGame_9b28e6c6127b3c4d: function(arg0, arg1) {
             window.ironwoodStoreImportedGame(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_ironwoodStoreObservedGame_1b3742c58c556b8e: function(arg0, arg1, arg2, arg3) {
+        __wbg_ironwoodStoreObservedGame_9175fbecfe27586e: function(arg0, arg1, arg2, arg3) {
             window.ironwoodStoreObservedGame(getStringFromWasm0(arg0, arg1), getStringFromWasm0(arg2, arg3));
         },
-        __wbg_ironwoodStudyPicker_174dcf5b0bd83cb1: function(arg0) {
+        __wbg_ironwoodStudyPicker_e0a419631fd76b63: function(arg0) {
             const ret = window.ironwoodStudyPicker();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodSubmit3dMove_8c2daba82410fce2: function(arg0, arg1) {
+        __wbg_ironwoodSubmit3dMove_33c1a2afc3a9c7f1: function(arg0, arg1) {
             const ret = window.ironwoodSubmit3dMove(getStringFromWasm0(arg0, arg1));
             return ret;
         },
-        __wbg_ironwoodTablebase_39814dc3907fef45: function(arg0, arg1, arg2, arg3, arg4, arg5) {
+        __wbg_ironwoodTablebase_dab3f872df526ade: function(arg0, arg1, arg2, arg3, arg4, arg5) {
             const ret = window.ironwoodTablebase(getStringFromWasm0(arg1, arg2), arg3 !== 0, arg4 !== 0, arg5 !== 0);
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTake3dMoves_2345e6b93e6dda6d: function(arg0) {
+        __wbg_ironwoodTake3dMoves_3305ee87f4f3172a: function(arg0) {
             const ret = window.ironwoodTake3dMoves();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeArchiveAnalysisRun_96401604639d2d89: function(arg0) {
+        __wbg_ironwoodTakeArchiveAnalysisRun_b32ecb7f1889d828: function(arg0) {
             const ret = window.ironwoodTakeArchiveAnalysisRun();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeBackgroundChanges_e46e3f08212cc1b8: function(arg0) {
+        __wbg_ironwoodTakeBackgroundChanges_73ce44b86478e960: function(arg0) {
             const ret = window.ironwoodTakeBackgroundChanges();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeBackground_fa45378a1972f6f8: function() {
+        __wbg_ironwoodTakeBackground_bc469e0c660bc7d7: function() {
             const ret = window.ironwoodTakeBackground();
             return ret;
         },
-        __wbg_ironwoodTakeFicsCompanionCommands_10d8e35fbba031e6: function(arg0) {
+        __wbg_ironwoodTakeFicsCompanionCommands_9aa24c51f8d53049: function(arg0) {
             const ret = window.ironwoodTakeFicsCompanionCommands();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeImportGames_71f1d481fd212723: function() {
+        __wbg_ironwoodTakeImportGames_1ffe7bdd9e76cb3b: function() {
             const ret = window.ironwoodTakeImportGames();
             return ret;
         },
-        __wbg_ironwoodTakeLobbyActions_60e452981e1ba1a8: function(arg0) {
+        __wbg_ironwoodTakeLobbyActions_ca94bde325763b03: function(arg0) {
             const ret = window.ironwoodTakeLobbyActions();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeProfileReviews_3157dd56a1802c72: function(arg0) {
+        __wbg_ironwoodTakeProfileReviews_b90c4d301bb87546: function(arg0) {
             const ret = window.ironwoodTakeProfileReviews();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeStudyPanelOpen_bb7271a99735cc92: function() {
+        __wbg_ironwoodTakeStudyPanelOpen_dc393ce87cf8c7f8: function() {
             const ret = window.ironwoodTakeStudyPanelOpen();
             return ret;
         },
-        __wbg_ironwoodTakeThemeSelections_cf0e95bc2398cdef: function(arg0) {
+        __wbg_ironwoodTakeThemeSelections_7f30eeac848c6e8c: function(arg0) {
             const ret = window.ironwoodTakeThemeSelections();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodTakeTrainingChanged_81902036f98eaa31: function() {
+        __wbg_ironwoodTakeTrainingChanged_5b1d2401bf7f2ce9: function() {
             const ret = window.ironwoodTakeTrainingChanged();
             return ret;
         },
-        __wbg_ironwoodTakeTrainingStarts_c5877d51a571bf90: function(arg0) {
+        __wbg_ironwoodTakeTrainingStarts_ef0e36260a242886: function(arg0) {
             const ret = window.ironwoodTakeTrainingStarts();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodThemeCompanionMode_a9be845bae6090ce: function() {
+        __wbg_ironwoodThemeCompanionMode_2fec79fcf2c6c063: function() {
             const ret = window.ironwoodThemeCompanionMode();
             return ret;
         },
-        __wbg_ironwoodThemeCompanionOpen_a4f3d5f25837cfe8: function() {
+        __wbg_ironwoodThemeCompanionOpen_429cecc874bee2a1: function() {
             const ret = window.ironwoodThemeCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodTrackUsage_2b94150550806674: function(arg0, arg1) {
-            window.ironwoodTrackUsage(getStringFromWasm0(arg0, arg1));
-        },
-        __wbg_ironwoodTrainingCompanionMode_a8ad7fa3d608149f: function() {
+        __wbg_ironwoodTrainingCompanionMode_da0db081dc9fa96b: function() {
             const ret = window.ironwoodTrainingCompanionMode();
             return ret;
         },
-        __wbg_ironwoodTrainingCompanionOpen_80510a2e9e449578: function() {
+        __wbg_ironwoodTrainingCompanionOpen_808a9ce17defe944: function() {
             const ret = window.ironwoodTrainingCompanionOpen();
             return ret;
         },
-        __wbg_ironwoodTrainingProfilesAction_c759e000cc9784db: function(arg0, arg1, arg2, arg3, arg4) {
+        __wbg_ironwoodTrainingProfilesAction_1d1ccbc9c1f3cac1: function(arg0, arg1, arg2, arg3, arg4) {
             const ret = window.ironwoodTrainingProfilesAction(getStringFromWasm0(arg1, arg2), getStringFromWasm0(arg3, arg4));
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32(arg0 + 4 * 1, len1, true);
             getDataViewMemory0().setInt32(arg0 + 4 * 0, ptr1, true);
         },
-        __wbg_ironwoodUpdateAndReload_9fc833ed51b26b90: function() {
+        __wbg_ironwoodUpdateAndReload_bf7215ef6732e88e: function() {
             window.ironwoodUpdateAndReload();
         },
-        __wbg_ironwoodUploadBackground_8a011d8edfa4b2ca: function() {
+        __wbg_ironwoodUploadBackground_61bd67b3c9a90bb2: function() {
             window.ironwoodUploadBackground();
         },
-        __wbg_ironwoodVersionDiagnostics_acb2df90ad7c5f6c: function(arg0) {
+        __wbg_ironwoodVersionDiagnostics_730040b4af1db080: function(arg0) {
             const ret = window.ironwoodVersionDiagnostics();
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
             const len1 = WASM_VECTOR_LEN;
@@ -3865,8 +3862,8 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 1086, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf);
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 1085, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
@@ -3895,8 +3892,8 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000007: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("MessageEvent")], shim_idx: 1086, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf_23);
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("MessageEvent")], shim_idx: 1085, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728_23);
             return ret;
         },
         __wbindgen_generic_0000000000000008: function(arg0, arg1) {
@@ -3910,8 +3907,8 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_000000000000000a: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 1089, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__hc0126d49c0816eaa);
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 1088, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            const ret = makeMutClosure(arg0, arg1, wasm_bindgen__convert__closures_____invoke__hed6ddf590a3bf239);
             return ret;
         },
         __wbindgen_generic_000000000000000b: function(arg0, arg1) {
@@ -3980,8 +3977,8 @@ function __wbg_get_imports() {
     };
 }
 
-function wasm_bindgen__convert__closures_____invoke__hc0126d49c0816eaa(arg0, arg1) {
-    wasm.wasm_bindgen__convert__closures_____invoke__hc0126d49c0816eaa(arg0, arg1);
+function wasm_bindgen__convert__closures_____invoke__hed6ddf590a3bf239(arg0, arg1) {
+    wasm.wasm_bindgen__convert__closures_____invoke__hed6ddf590a3bf239(arg0, arg1);
 }
 
 function wasm_bindgen__convert__closures_____invoke__hc86f24272c98cb0b(arg0, arg1) {
@@ -3991,8 +3988,8 @@ function wasm_bindgen__convert__closures_____invoke__hc86f24272c98cb0b(arg0, arg
     }
 }
 
-function wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf(arg0, arg1, arg2) {
-    wasm.wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf(arg0, arg1, arg2);
+function wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728(arg0, arg1, arg2) {
+    wasm.wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728(arg0, arg1, arg2);
 }
 
 function wasm_bindgen__convert__closures_____invoke__h223c697a3bbe7068(arg0, arg1, arg2) {
@@ -4007,8 +4004,8 @@ function wasm_bindgen__convert__closures_____invoke__h0d9cf8010272419a(arg0, arg
     wasm.wasm_bindgen__convert__closures_____invoke__h0d9cf8010272419a(arg0, arg1, arg2);
 }
 
-function wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf_23(arg0, arg1, arg2) {
-    wasm.wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf_23(arg0, arg1, arg2);
+function wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728_23(arg0, arg1, arg2) {
+    wasm.wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728_23(arg0, arg1, arg2);
 }
 
 function wasm_bindgen__convert__closures_____invoke__h05b652a48fee2551(arg0, arg1, arg2) {

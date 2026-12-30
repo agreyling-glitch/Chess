@@ -1,0 +1,8 @@
+{{ define "main" }}
+<header class="help-heading">
+  <p class="eyebrow">Ironwood Chess</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede">{{ .Description }}</p>
+</header>
+{{ partial "section-rows.html" . }}
+{{ end }}

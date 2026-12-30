@@ -19,7 +19,7 @@ The sidebar can collapse to icons while keeping the selected mode visible. Move 
 
 ## Report a problem from the app
 
-Choose **Help → Report a bug…**, or use the report button if Ironwood fails to start. Review the diagnostics before sending. From the board, you can also preview and attach the current game as PGN. You can send a report with usage statistics turned off. [Reporting bugs](/help/optional-usage-statistics/#report-a-bug)
+Choose **Help → Report a bug…** or use the report button if Ironwood fails to start. The report includes your description and the app version. You can add a reply email, opt into sharing diagnostics and, from the board, preview and attach a game as PGN. Keep the **MT-** reference after sending. [How to report a bug](/help/report-a-bug/).
 
 ## Read and practice Lichess studies
 
@@ -295,9 +295,7 @@ Lichess account sign-in can remain available alongside FICS without replacing th
 
 Use **Game library** for Saved Games, Import, Backup and Restore, Storage information, Clear saved games, and Reset all local data. **Settings** starts with Engine settings and Companion connection. There is no separate Storage menu or Companion archive window. Browser storage keeps games, annotations, backgrounds, and display preferences locally. **Game library → Backup and Restore…** creates Browser JSON backups with Merge or Replace restore, or server-side database snapshots in the selected Companion’s configured backup folder. Move and resize Storage Information to inspect game counts and browser usage in scrollable recessed sections. Install the app and explicitly store the engine for offline play and analysis without an account. Lichess play and chat, and FICS play, spectating, and chat require an internet connection and send game activity and messages to the server; local engine analysis and screenshot processing run on your device.
 
-## Optional usage statistics
-
-Choose whether to share visits and usage events with PostHog, and change your choice from **Analytics settings**. Session recording and automatic interaction capture are disabled; game positions, moves, notes, and player names are excluded from these usage events. Local play and analysis work with either choice. Automatic freeze reporting is not currently implemented. [Usage statistics and privacy](/help/optional-usage-statistics/).
+Ironwood sends no usage analytics or automatic error reports. The [privacy notice](/privacy/) explains what you can choose to share when reporting a bug.
 
 ## Device and browser compatibility
 

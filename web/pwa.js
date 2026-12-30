@@ -1,4 +1,3 @@
-import './analytics.js';
 import { isMobileDevice } from './device-support.js';
 window.ironwoodHasDeferredUpdate = () => false;
 window.ironwoodUpdateAndReload = () => {};
@@ -35,6 +34,7 @@ window.ironwoodUpdateAndReload = () => {
 
 const versionDiagnostics = {
   status: 'Checking versions…',
+  build_id: '__BUILD_ID__',
   environment: isLocalhost ? 'Local development' : location.origin,
   app_version: runningAppVersion,
   package_version: runningPackageVersion,

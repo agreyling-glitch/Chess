@@ -208,6 +208,54 @@ test('OAuth callback bridge initializes before Rust; normal sessions reconnect a
   }
 });
 
+test('cached WASM can start games and analysis without calling an older usage handler', async t => {
+  const { dom, target } = environment('https://ironwood.test/play/');
+  t.after(() => dom.window.close());
+  const events = [];
+  const legacyHandler = event => events.push(event);
+  target.ironwoodTrackUsage = legacyHandler;
+  let pwaLoaded = false;
+  const success = await startChessApp({
+    target, compile: async () => ({}), afterPaint: async () => {},
+    loadModule: async url => {
+      if (url === '/pkg/battle_chess.js') return {
+        default: async () => target.ironwoodTrackUsage('game_started'),
+      };
+      if (url === '/game-storage.js') return { initializeGameStorage: async () => {} };
+      if (url === '/pwa.js') {
+        target.ironwoodTrackUsage = legacyHandler;
+        pwaLoaded = true;
+      }
+      return {};
+    },
+  });
+  await flush();
+  assert.equal(success, true);
+  assert.equal(pwaLoaded, true);
+  target.ironwoodTrackUsage('game_analysis_started');
+  assert.deepEqual(events, []);
+});
+
+test('failed WASM downloads offer local diagnostics without loading a reporting service', async t => {
+  const { dom, target } = environment();
+  t.after(() => dom.window.close());
+  const modules = [];
+  let diagnostics;
+  target.ironwoodShowStartupError = details => { diagnostics = details; };
+  const success = await startChessApp({
+    target,
+    compile: url => compileAppWasm(url, async () => new Response('private error', { status: 503 })),
+    loadModule: async url => {
+      modules.push(new URL(url, target.location.href).pathname);
+      return {};
+    },
+  });
+  await flush();
+  assert.equal(success, false);
+  assert.deepEqual(diagnostics, { startup_stage: 'wasm_fetch', failure_reason: 'http_error', http_status: 503 });
+  assert.deepEqual(modules.sort(), ['/board-clipboard.js', '/game-storage.js', '/pkg/battle_chess.js']);
+});
+
 test('optional storage/clipboard failures do not prevent board startup; core failure remains visible', async () => {
   for (const failCore of [false, true]) {
     const { dom, target, warnings } = environment();

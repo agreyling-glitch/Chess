@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
 import { buildPieceThemes } from './build-piece-themes.mjs';
 import { buildBoardThemes } from './build-board-themes.mjs';
+import { buildId } from './build-id.mjs';
 
 const root = join(import.meta.dirname, '..');
 const source = join(root, 'web');
@@ -82,23 +83,27 @@ function hashTree(directory, hash, prefix = '') {
   }
 }
 
+const release = JSON.parse(readFileSync(join(target, 'pkg', 'package.json'), 'utf8')).version;
+if (!/^\d+\.\d+\.\d+$/.test(release)) throw new Error('Invalid Ironwood package version');
+const revision = buildId(root);
+const pwaPath = join(target, 'pwa.js');
+const bugReportPath = join(target, 'bug-report.js');
+writeFileSync(bugReportPath, readFileSync(bugReportPath, 'utf8')
+  .replaceAll('__REPORT_VERSION__', `v${release} build ${revision}`));
+writeFileSync(pwaPath, readFileSync(pwaPath, 'utf8').replaceAll('__BUILD_ID__', revision));
+
 const shellHash = createHash('sha256');
 hashTree(target, shellHash);
 const shellVersion = shellHash.digest('hex').slice(0, 20);
 
-const pwaPath = join(target, 'pwa.js');
-const analyticsPath = join(target, 'analytics.js');
-writeFileSync(analyticsPath, readFileSync(analyticsPath, 'utf8')
-  .replaceAll('__PACKAGE_VERSION__', packageVersion));
-const bugReportPath = join(target, 'bug-report.js');
-writeFileSync(bugReportPath, readFileSync(bugReportPath, 'utf8')
-  .replaceAll('__PACKAGE_VERSION__', packageVersion));
 writeFileSync(pwaPath, readFileSync(pwaPath, 'utf8')
   .replaceAll('__APP_SHELL_VERSION__', shellVersion)
   .replaceAll('__PACKAGE_VERSION__', packageVersion)
   .replaceAll('__ENGINE_CACHE_VERSION__', engineVersion));
 writeFileSync(join(target, 'app-version.json'), `${JSON.stringify({
   version: shellVersion,
+  release,
+  build_id: revision,
   package_version: packageVersion,
   engine: { name: 'Stockfish', release: 19, cache_version: engineVersion },
 })}\n`);
@@ -108,4 +113,4 @@ const serviceWorker = readFileSync(serviceWorkerPath, 'utf8')
   .replaceAll('__APP_SHELL_VERSION__', shellVersion)
   .replaceAll('__ENGINE_CACHE_VERSION__', engineVersion);
 writeFileSync(serviceWorkerPath, serviceWorker);
-console.log(`App version: ${shellVersion} · engine cache: ${engineVersion}`);
+console.log(`Ironwood v${release} · build ${revision} · shell ${shellVersion} · engine cache ${engineVersion}`);

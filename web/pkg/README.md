@@ -171,6 +171,8 @@ of more than 20% of a volume's rows also stops preparation for review.
 use `npm run openings:update -- --revision <full-upstream-commit>`, then rebuild.
 Repeating an unchanged update does not rewrite its provenance timestamp. Routine
 WASM-only development remains offline with `npm run build:wasm`.
+To pin release preparation to a reviewed upstream snapshot, set
+`IRONWOOD_OPENINGS_REVISION` to its full 40-character commit for that run.
 
 For Cloudflare Workers Builds, use `npm run build:cloudflare` as the build
 command and `npx wrangler deploy` as the deploy command. The compiled application
@@ -181,6 +183,10 @@ the required artifacts and prepares `.wrangler-assets` for Wrangler.
 After changing Rust code, run `npm run build` locally and commit the refreshed
 `web/pkg` files along with the source change. This makes the compiled artifact
 reviewable and ensures Cloudflare deploys exactly the build that was tested.
+The release version comes from the compiled Rust package. When preparing the
+web assets, Wrangler's build script stamps the first eight characters of the
+Workers Builds commit or local Git HEAD into About, diagnostics and bug reports.
+The shell and WASM hashes still control update and cache checks.
 
 Marble, Wood, and Glass 2D piece images load on demand. The default pieces remain
 embedded, and Merida pieces keep the board usable while an optional theme loads
@@ -328,27 +334,18 @@ engine and NNUE network are unchanged. The adapter rejects an unexpected engine 
 review it when upgrading Stockfish. Run `node --test tests/engine-worker.test.mjs` to validate
 the startup handshake and worker-loading barrier.
 
-### Optional PostHog analytics
+### Manual bug reports
 
-Analytics require explicit acceptance. Other preview hosts have usage analytics disabled.
-Localhost and `127.0.0.1` enable the statistics choice automatically, without a special URL parameter. Open `http://127.0.0.1:8788/play/`, then choose **Allow statistics**. Unanswered or declined consent sends no events.
-Test events go to the configured project with `environment = local_test`; filter production dashboards to `environment = production`.
-Use **Analytics settings** to decline or allow again. Do not use a personal API key in frontend code.
+Open **Help → Report a bug…** or use the report button on the startup error screen.
+Ironwood sends no usage analytics or automatic error reports. **Send report** sends the
+description and app version. A reply email is optional. The diagnostics checkbox starts
+unchecked. Users can review the details before including them. From the board, users can
+also preview and attach the current game as PGN up to 64 KiB. This dialog does not accept screenshots.
 
-Rebuild analytics with `node scripts/build-analytics.mjs` (also runs during `build:site`).
-The Apache 2.0/MIT SDK is pinned in package-lock.json and notices are copied into web/licenses.
-Run `node --test tests/analytics.test.mjs` to check consent and context filtering.
-
-Events: `$pageview`, `app_opened`, `game_started` (local new games), `game_analysis_started` (full-game analysis),
-and `active_usage` with `active_seconds`. Active time requires a focused, visible app with input in the last two minutes.
-For active minutes, sum active_seconds / 60, grouped by PostHog session ID; average or take the median across sessions.
-Unique visitors represent browsers that accepted analytics, not all people. Blocked/offline activity is not queued by Ironwood.
-Session replay, automatic interaction capture, surveys, performance capture, and automatic exception capture are disabled. Ironwood explicitly captures sanitized WASM startup exceptions after consent. Reports include the build, startup stage, failure category, and a numeric HTTP status when available.
-
-**Help → Report a bug…** and the startup error screen use a separate, explicit `bug_report_submitted` event. This works with analytics off and includes the description, optional reply email, previewed diagnostics, and any PGN the user chooses to attach. A matching consented startup exception can be linked by event ID. Use the saved [Ironwood Bug Reports view](https://us.posthog.com/project/658773/insights/RJWReyxs) to review submissions.
-Maintain separate Production and Local Test dashboards. Use `environment = production` and
-`environment = local_test` respectively, including filters embedded in SQL queries. Use separate
-copies of insights so changing a test chart does not change the production chart.
+The shared MonkeyTactics feedback service on Cloudflare accepts reports for `ironwood-chess`
+at `POST /api/v1/reports`. A successful submission returns an `MT-…` reference.
+Cloudflare D1 stores reports for review in the [private owner inbox](https://feedback.monkeytactics.com/admin/).
+Email notifications contain only the app name, reference and private link. Reports have no automatic deletion schedule.
 
 ### Lichess player profiles
 
@@ -392,7 +389,7 @@ Fine linen and procedural paper grain distinguish recessed study surfaces withou
 
 Puzzles now synchronize with the **main board**, using its appearance. Played attempts are saved in the Puzzles library category separately from device-wide progress. Save a temporary profile review explicitly before switching to a puzzle; reopen saved games from the library afterward.
 
-The Help center supports article-text search with multiple terms, topic filters, quick links, and per-article contents. Dedicated guides cover player profiles, expanded graphs, and recovery. Features includes navigation across the current workflows. Optional analytics still excludes automatic freeze reporting; discussing a watchdog did not enable one.
+The Help center supports article-text search with multiple terms, topic filters, quick links, and per-article contents. Dedicated guides cover player profiles, expanded graphs, and recovery. Features includes navigation across the current workflows.
 
 ### Current menus and library tools
 

@@ -593,9 +593,17 @@ export function install3dCompanion(target) {
 }
 
 function installFallbacks(target) {
+  // A deferred update can pair this bootstrap with older cached WASM glue.
+  // Ignore its game and analysis events, even if a cached script assigns the hook later.
+  const ignoreUsage = () => {};
+  Object.defineProperty(target, 'ironwoodTrackUsage', {
+    configurable: true,
+    get: () => ignoreUsage,
+    set() {},
+  });
   for (const name of ['StoreCurrentGame', 'StoreObservedGame', 'StoreImportedGame', 'StartNewStoredGame',
     'EnsureImportedIndex', 'RefreshStorageStatus', 'BeginBatchImport', 'EndBatchImport',
-    'RefreshVersionDiagnostics', 'UpdateAndReload', 'TrackUsage', 'OpenBugReport', 'ExplorerRetry', 'ExplorerRefresh'])
+    'RefreshVersionDiagnostics', 'UpdateAndReload', 'OpenBugReport', 'ExplorerRetry', 'ExplorerRefresh'])
     target[`ironwood${name}`] ??= () => {};
   for (const name of ['IsImportedDuplicate', 'ImportedIndexReady', 'ArchiveImportAvailable', 'HasDeferredUpdate', 'ExplorerSignedIn'])
     target[`ironwood${name}`] ??= () => false;
@@ -674,14 +682,12 @@ export async function startChessApp({
   const token = Date.now();
   const asset = path => local ? `${path}?v=${token}` : path;
   const loading = target.document.getElementById('loading');
-  let startupReported = false;
   let startupDiagnostics;
   const wasmStartup = async (stage, reason, operation) => {
     try {
       return await operation();
     } catch (error) {
-      if (!startupReported) {
-        startupReported = true;
+      if (!startupDiagnostics) {
         const fetchError = stage === 'wasm_compile' && error instanceof WasmFetchError;
         startupDiagnostics = {
           startup_stage: fetchError ? 'wasm_fetch' : stage,
@@ -689,12 +695,6 @@ export async function startChessApp({
           ...(fetchError && Number.isInteger(error.status) && error.status >= 100 && error.status <= 599
             ? { http_status: error.status } : {}),
         };
-        void Promise.resolve().then(() => loadModule('/analytics.js'))
-          .then(module => module.reportWasmStartupFailure(
-            startupDiagnostics.startup_stage,
-            startupDiagnostics.failure_reason,
-            startupDiagnostics.http_status,
-          )).catch(() => {});
       }
       throw error;
     }

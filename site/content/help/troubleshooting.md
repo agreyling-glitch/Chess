@@ -39,4 +39,4 @@ Deleting saved puzzle playback does not reset puzzle progress; deleting a saved 
 
 {{< companion-help >}}
 
-Include steps to reproduce, expected and actual behavior, browser, relevant settings, and any error text. Avoid sharing authorization tokens or private notes. Optional usage statistics currently measure visits and usage; automatic freeze reporting has not been implemented. See [Optional usage statistics](/help/optional-usage-statistics/).
+Ironwood does not report freezes or startup failures automatically. Choose **Help → Report a bug…** or use the report button on the startup error screen. Include the steps to reproduce the problem, what you expected and what happened. Review any optional diagnostics before sharing them. Leave out passwords, connection tokens and private notes. See [Report a bug](/help/report-a-bug/).

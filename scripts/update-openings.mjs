@@ -77,6 +77,6 @@ export async function updateOpenings({root=resolve(import.meta.dirname,'..'),fet
 }
 if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
   const args=process.argv.slice(2);if(args.length&&!(args.length===2&&args[0]==='--revision'))throw Error('Usage: node scripts/update-openings.mjs [--revision <commit>]');
-  const result=await updateOpenings({revision:args[1]});
+  const result=await updateOpenings({revision:args[1] ?? process.env.IRONWOOD_OPENINGS_REVISION});
   console.log(`Opening dataset ${result.changed?'updated':'verified'} at ${result.revision} (${Object.values(result.files).reduce((sum,file)=>sum+file.rows,0)} lines, CC0-1.0).`);
 }

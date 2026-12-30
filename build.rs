@@ -1,24 +1,43 @@
 use std::{env, process::Command};
 
-fn main() {
-    println!("cargo:rerun-if-env-changed=CF_PAGES_COMMIT_SHA");
-    println!("cargo:rerun-if-env-changed=CF_COMMIT_SHA");
-    println!("cargo:rerun-if-env-changed=GITHUB_SHA");
-    println!("cargo:rerun-if-changed=.git/HEAD");
+fn git(args: &[&str]) -> Option<String> {
+    let output = Command::new("git").args(args).output().ok()?;
+    output
+        .status
+        .success()
+        .then(|| String::from_utf8_lossy(&output.stdout).trim().to_owned())
+}
 
-    let revision = ["CF_PAGES_COMMIT_SHA", "CF_COMMIT_SHA", "GITHUB_SHA"]
+fn watch_git_path(name: &str) {
+    if let Some(path) = git(&["rev-parse", "--git-path", name]) {
+        println!("cargo:rerun-if-changed={path}");
+    }
+}
+
+fn main() {
+    let sources = [
+        "WORKERS_CI_COMMIT_SHA",
+        "CF_PAGES_COMMIT_SHA",
+        "CF_COMMIT_SHA",
+        "GITHUB_SHA",
+    ];
+    for name in sources {
+        println!("cargo:rerun-if-env-changed={name}");
+    }
+    // HEAD usually names a branch. Committing changes the ref, not HEAD itself.
+    // Ask Git for both paths so this also works in linked worktrees.
+    watch_git_path("HEAD");
+    if let Some(branch) = git(&["symbolic-ref", "--quiet", "HEAD"]) {
+        watch_git_path(&branch);
+    }
+    let revision = sources
         .into_iter()
-        .find_map(|name| env::var(name).ok().filter(|value| !value.is_empty()))
-        .or_else(|| {
-            Command::new("git")
-                .args(["rev-parse", "--short=8", "HEAD"])
-                .output()
-                .ok()
-                .filter(|output| output.status.success())
-                .and_then(|output| String::from_utf8(output.stdout).ok())
-                .map(|value| value.trim().to_owned())
-        })
-        .unwrap_or_else(|| "development".to_owned());
-    let short_revision: String = revision.chars().take(8).collect();
-    println!("cargo:rustc-env=IRONWOOD_BUILD_ID={short_revision}");
+        .filter_map(|name| env::var(name).ok())
+        .find(|value| value.len() == 40 && value.bytes().all(|b| b.is_ascii_hexdigit()))
+        .or_else(|| git(&["rev-parse", "--verify", "HEAD"]));
+    let id = revision
+        .as_deref()
+        .and_then(|sha| sha.get(..8))
+        .unwrap_or("development");
+    println!("cargo:rustc-env=IRONWOOD_BUILD_ID={id}");
 }

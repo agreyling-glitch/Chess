@@ -1,0 +1,15 @@
+<article class="features-content prose">
+  {{ range split .Content "<h2" }}
+    {{ if strings.TrimSpace . }}
+      {{ $parts := split . "</h2>" }}
+      {{ if gt (len $parts) 1 }}
+        <section class="feature-section">
+          {{ printf "<h2%s</h2>" (index $parts 0) | safeHTML }}
+          <div class="feature-description">{{ delimit (after 1 $parts) "</h2>" | safeHTML }}</div>
+        </section>
+      {{ else }}
+        {{ . | safeHTML }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+</article>

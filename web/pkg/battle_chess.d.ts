@@ -74,12 +74,12 @@ export interface InitOutput {
     readonly wasm_bindgen__convert__closures_____invoke__h19d4157273093e84_24: (a: number, b: number, c: any) => [number, number];
     readonly wasm_bindgen__convert__closures_____invoke__h19d4157273093e84_25: (a: number, b: number, c: any) => [number, number];
     readonly wasm_bindgen__convert__closures_____invoke__h0d9cf8010272419a: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h20f5ff84f78c7728_23: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h223c697a3bbe7068: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h223c697a3bbe7068_20: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h912a2e277278efaf_23: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__hc86f24272c98cb0b: (a: number, b: number) => [number, number];
-    readonly wasm_bindgen__convert__closures_____invoke__hc0126d49c0816eaa: (a: number, b: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__hed6ddf590a3bf239: (a: number, b: number) => void;
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __externref_table_alloc: () => number;

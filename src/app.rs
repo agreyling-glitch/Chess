@@ -242,6 +242,7 @@ struct BatchImportStatus {
 #[derive(Deserialize, Default)]
 struct VersionDiagnostics {
     status: String,
+    build_id: Option<String>,
     environment: Option<String>,
     app_version: Option<String>,
     package_version: Option<String>,
@@ -255,6 +256,15 @@ struct VersionDiagnostics {
     online: Option<bool>,
     cross_origin_isolated: Option<bool>,
     browser: Option<String>,
+}
+
+impl VersionDiagnostics {
+    fn build_id(&self) -> &str {
+        // The web deployment is packaged after the compiled WASM is committed.
+        self.build_id.as_deref()
+            .filter(|id| id.len() == 8 && id.bytes().all(|b| b.is_ascii_hexdigit()))
+            .unwrap_or(env!("IRONWOOD_BUILD_ID"))
+    }
 }
 
 #[cfg(target_arch = "wasm32")]
@@ -543,8 +553,6 @@ extern "C" {
     fn has_deferred_update() -> bool;
     #[wasm_bindgen::prelude::wasm_bindgen(js_namespace = window, js_name = ironwoodUpdateAndReload)]
     fn update_and_reload();
-    #[wasm_bindgen::prelude::wasm_bindgen(js_namespace = window, js_name = ironwoodTrackUsage)]
-    fn track_usage(event: &str);
     #[wasm_bindgen::prelude::wasm_bindgen(js_namespace = window, js_name = ironwoodOpenBugReport)]
     fn open_bug_report(diagnostics: wasm_bindgen::JsValue, pgn: &str);
     #[wasm_bindgen::prelude::wasm_bindgen(js_namespace = window, js_name = ironwoodFicsConnect)]
@@ -3840,7 +3848,7 @@ impl ChessApp {
             "Ironwood Chess diagnostics\nStatus: {}\nApp: v{} · build {}\nEnvironment: {}\nLoaded shell: {}\nServer shell: {}\nLoaded WASM package: {}\nServer WASM package: {}\nLoaded engine: {}\nServer engine: {}\nService worker: {}\nService-worker shell: {}\nService-worker engine: {}\nOnline: {}\nCross-origin isolated: {}\nBrowser: {}",
             details.status,
             env!("CARGO_PKG_VERSION"),
-            env!("IRONWOOD_BUILD_ID"),
+            details.build_id(),
             Self::diagnostic_value(&details.environment),
             Self::diagnostic_value(&details.app_version),
             Self::diagnostic_value(&details.server_app_version),
@@ -4341,6 +4349,7 @@ impl ChessApp {
             return;
         }
 
+        let diagnostics = Self::version_diagnostics_snapshot();
         let mut close = false;
         let width = (ctx.content_rect().width() - 48.0).clamp(280.0, 500.0);
         let response = egui::Modal::new(egui::Id::new("about_ironwood_chess"))
@@ -4377,7 +4386,7 @@ impl ChessApp {
                                         RichText::new(format!(
                                             "v{}  ·  build {}",
                                             env!("CARGO_PKG_VERSION"),
-                                            env!("IRONWOOD_BUILD_ID")
+                                            diagnostics.build_id()
                                         ))
                                         .size(12.0),
                                     );
@@ -4544,7 +4553,6 @@ impl ChessApp {
                         .stroke(Stroke::new(1.0, Color32::from_white_alpha(25)))
                         .corner_radius(6.0).inner_margin(12.0).show(ui, |ui| {
                     ui.set_min_width(ui.available_width());
-                    let diagnostics = Self::version_diagnostics_snapshot();
                     egui::CollapsingHeader::new("Version diagnostics")
                         .id_salt("about_version_diagnostics")
                         .show(ui, |ui| {
@@ -12103,8 +12111,6 @@ impl ChessApp {
         self.realtime_analysis_due_at = None;
         self.clear_verification();
         self.game_analysis = vec![None; self.review_positions.len()];
-        #[cfg(target_arch = "wasm32")]
-        track_usage("game_analysis_started");
         self.game_analysis_running = true;
         self.game_analysis_paused = false;
         self.game_analysis_index = Some(0);
@@ -12719,7 +12725,6 @@ impl ChessApp {
         };
         #[cfg(target_arch = "wasm32")]
         if !self.fics_active {
-            track_usage("game_started");
             start_new_stored_game(if self.new_game_training { "training" } else { "mine" });
         }
         if !self.fics_observing && !self.new_game_training {
@@ -17992,6 +17997,17 @@ mod tests {
                 });
             }
         }
+    }
+
+    #[test]
+    fn about_uses_packaged_build_id_and_falls_back_for_unstamped_builds() {
+        let mut details = VersionDiagnostics::default();
+        assert_eq!(details.build_id(), env!("IRONWOOD_BUILD_ID"));
+        details.build_id = Some("__BUILD_ID__".into());
+        assert_eq!(details.build_id(), env!("IRONWOOD_BUILD_ID"));
+        details.build_id = Some("a1b2c3d4".into());
+        assert_eq!(details.build_id(), "a1b2c3d4");
+        assert!(ChessApp::version_diagnostics_report(&details).contains("build a1b2c3d4"));
     }
 
     #[test]

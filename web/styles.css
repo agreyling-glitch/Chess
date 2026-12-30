@@ -773,7 +773,7 @@ canvas { display:block; }
 }
 #ironwood-bug-report .report-disclosure,
 #ironwood-bug-report .report-attachment p { font-size: 0.8125rem; }
-#ironwood-bug-report [role="status"]:empty { margin-top: -1rem; }
+#ironwood-bug-report [role="status"]:empty { display: none; }
 #ironwood-bug-report [role="status"] { overflow-wrap: anywhere; }
 #ironwood-bug-report footer {
   display: flex;
@@ -782,6 +782,18 @@ canvas { display:block; }
   gap: 0.5rem;
   padding-top: 0.85rem;
   border-top: 1px solid #45413a;
+}
+#ironwood-bug-report footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.75rem;
+  margin-inline-end: auto;
+  color: #edc47a;
+  text-underline-offset: 0.2em;
+}
+@media (max-width: 360px) {
+  #ironwood-bug-report footer a { flex-basis: 100%; }
 }
 #ironwood-bug-report button {
   min-height: 2.75rem;
@@ -801,3 +813,10 @@ canvas { display:block; }
 }
 #ironwood-bug-report button:disabled { opacity: 0.6; cursor: default; }
 #ironwood-bug-report :focus-visible { outline: 2px solid #edc47a; outline-offset: 2px; }
+@media (max-height: 780px) {
+  #ironwood-bug-report header,
+  #ironwood-bug-report form { padding: 0.75rem 1.25rem; }
+  #ironwood-bug-report form { gap: 0.75rem; }
+  #ironwood-bug-report .report-attachment { padding-block: 0.625rem; }
+  #ironwood-bug-report footer { padding-top: 0.625rem; }
+}
