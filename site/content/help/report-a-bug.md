@@ -24,4 +24,6 @@ Ironwood includes the app version. Enter a **Reply email** if you would like the
 
 Choose **Send report** while connected to the internet. When the report arrives, Ironwood shows a reference beginning with **MT-**. Keep it for follow-up. If sending fails, check your connection and retry from the same dialog.
 
-The shared MonkeyTactics feedback service stores reports on Cloudflare for review in a private owner inbox. Email alerts contain only the app name, reference and private link. Reports are not automatically deleted. See the [privacy notice](/privacy/) for details.
+The shared MonkeyTactics feedback service stores reports on Cloudflare for review in a private owner inbox. Individual email alerts contain only the app name, reference and private link.
+
+We keep open reports while we investigate. Daily cleanup deletes resolved or closed reports 90 days after their last update and spam 7 days after the owner confirms it. We delete any attached game with the report. See the [privacy notice](/privacy/) for details.

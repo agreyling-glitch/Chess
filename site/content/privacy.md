@@ -28,8 +28,16 @@ Diagnostics and game attachments are off by default. You can preview both before
 
 The MonkeyTactics feedback service stores reports in Cloudflare D1. Cloudflare processes your network request. The service uses your IP address to limit repeated submissions and leaves it out of the stored report.
 
-The owner reviews reports in a private inbox. Email alerts include only the app name, report reference, and a private link. Reports are not automatically deleted.
+The owner reviews reports in a private inbox. Individual email alerts include only the app name, report reference, and a private link.
 
 Keep the reference beginning with **MT-** if you need to follow up.
+
+## How long we keep reports
+
+We keep new reports and reports under investigation while they remain open. A daily cleanup deletes resolved or closed reports 90 days after their last update. If the owner reopens a report, the countdown stops.
+
+We delete spam 7 days after the owner confirms it. An automatic spam flag alone never starts that countdown.
+
+When we delete a report, we also delete its reply email address, diagnostics, attached game and internal notes.
 
 [How to report a bug](/help/report-a-bug/) · [Return to Ironwood](/play/)
